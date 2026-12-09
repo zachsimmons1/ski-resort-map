@@ -1,5 +1,4 @@
 Resort,Location,Country,Lat_Long,Latitude,Longitude
-Cooper Spur, Oregon, United States,"45.412129, -121.605344",45.412129,-121.605344
 Mammoth Mountain,California,United States,"37.650416, -119.037997",37.650416,-119.037997
 Northstar,California,United States,"39.274846, -120.120977",39.274846,-120.120977
 Palisades Tahoe,California,United States,"39.195586, -120.234794",39.195586,-120.234794
@@ -25,6 +24,7 @@ Waterville,New Hampshire,United States,"43.965212, -71.528830",43.965212,-71.528
 Gore,New York,United States,"43.673861, -74.007502",43.673861,-74.007502
 West Mountain,New York,United States,"43.285631, -73.725749",43.285631,-73.725749
 Whiteface,New York,United States,"44.353328, -73.862916",44.353328,-73.862916
+Cooper Spur,Oregon, United States,"45.412129, -121.605344",45.412129,-121.605344
 Meadows,Oregon,United States,"45.331567, -121.664810",45.331567,-121.66481
 Mt. Bachelor,Oregon,United States,"43.996673, -121.665805",43.996673,-121.665805
 Skibowl,Oregon,United States,"45.297696, -121.756587",45.297696,-121.756587
